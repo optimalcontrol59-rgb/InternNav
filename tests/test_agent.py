@@ -12,7 +12,7 @@ agent_cfg = AgentCfg(
         'env_num': 1,
         'sim_num': 1,
         'vis_debug': False,
-        'model_path': "/inspire/hdd/project/robot3d/hudongnan-253108020044/model_weight/InternNav/InternVLA-N1-pretrained",
+        'model_path': "checkpoints/InternRobotics-InternVLA-N1-DualVLN-NextDiT",
         'camera_intrinsic': [[585.0, 0.0, 320.0], [0.0, 585.0, 240.0], [0.0, 0.0, 1.0]],
         'width': 640,
         'height': 480,
