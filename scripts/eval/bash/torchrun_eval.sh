@@ -20,6 +20,10 @@ CONFIG_BASENAME=$(basename "$CONFIG" .py)
 CONFIG_PREFIX=$(echo "$CONFIG_BASENAME" | sed 's/_cfg$//')
 EVAL_LOG="logs/${CONFIG_PREFIX}_eval.log"
 
+export HABITAT_SIM_EGL_DEVICE_ID=0
+export __GLX_VENDOR_LIBRARY_NAME=nvidia
+export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:$LD_LIBRARY_PATH
+
 torchrun \
   --nproc_per_node=1 \
   --master_port=2333 \
